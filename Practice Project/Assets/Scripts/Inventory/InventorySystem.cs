@@ -104,5 +104,4 @@ public class InventorySystem : MonoBehaviour
         inventory = new List<InventoryItem>();
         m_itemDirectory = new Dictionary<InventoryItemData, InventoryItem>();
     }
-    
 }
